@@ -25,10 +25,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'qbehaviour_wilkinsoncoutts';
-$plugin->version   = 2026082901;
+$plugin->version   = 2026120700;
 $plugin->requires  = 2024041600;
 $plugin->maturity  = MATURITY_STABLE;
-$plugin->release = '3.2'; // RELEASE RECOVERY: Republished the reviewed authoritative source under a new immutable tag because the historical tag contained a different source tree. No functional changes.
+$plugin->release = '3.3'; // Declares Moodle 5.3 support.
 // v2.9: ROOT-CAUSE FIX for "Leave site?" dialog on MCQ last-page nav-block clicks.
 // All prior approaches (v2.3–v2.8) were fundamentally broken for two reasons:
 //
@@ -69,4 +69,4 @@ $plugin->release = '3.2'; // RELEASE RECOVERY: Republished the reviewed authorit
 // v2.1: FIX — Nav panel clicks on last page now activate free-nav.
 // v2.0: FIX — Persist answers before free-navigation.
 // v1.9: FIX — Navigating back from last question no longer locks answers.
-$plugin->supported = [403, 404];
+$plugin->supported = [403, 503];
